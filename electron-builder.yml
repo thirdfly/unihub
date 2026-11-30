@@ -11,9 +11,11 @@ files:
   - node_modules/@electron-toolkit/**/*
   - node_modules/adm-zip/**/*
   - node_modules/lmdb/**/*
+  - node_modules/@lmdb/**/*
   - node_modules/msgpackr/**/*
   - node_modules/msgpackr-extract/**/*
   - node_modules/node-gyp-build/**/*
+  - node_modules/node-gyp-build-optional-packages/**/*
   - node_modules/ordered-binary/**/*
   - node_modules/weak-lru-cache/**/*
   - node_modules/file-icon/**/*
